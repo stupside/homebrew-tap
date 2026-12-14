@@ -1,9 +1,9 @@
 cask "castor" do
   arch arm: "arm64", intel: "amd64"
 
-  version "v2.6.0"
-  sha256 arm:   "887b7fc5c3f056b5bd5535a4e101a2b905d38398b3ec216f45483c122798bf06",
-         intel: "a224fd766bbb30791feafa8c19e680fbf49855c6edf9a0d2c58518932761cc60"
+  version "v2.6.1"
+  sha256 arm:   "95aa49ebd9144dc8d1522beb55b07c4a055cd2d478dae7d313186d9b6d7eca32",
+         intel: "a13e62ddbbbfeb4338d2a8e668b4375ff0ca59c499899ba1b777e6d398eac3b5"
 
   url "https://github.com/stupside/castor/releases/download/#{version}/castor_#{version}_darwin_#{arch}.tar.gz"
   name "castor"
